@@ -23,10 +23,5 @@ OWASP Top 10, Cloudflare, ModSecurity, Fail2ban, WAF, Hardening Linux, análise 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LeoReAlert&layout=compact&theme=dark)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=LeoReAlert&theme=dark)
 
-### Projetos públicos em destaque
-- Gerenciador Financeiro — gerenciador financeiro com pagamento recorrente, em PHP, JS, HTML e CSS — github.com/LeoReAlert/Gerenciador-financeiro-master
-- Agência Web — front-end completo e funcional, site one page com menu dropdown — github.com/LeoReAlert/Agencia-web-HTML5-CSS3
-- killersbr-site — site em HTML — github.com/LeoReAlert/killersbr-site
-
 ### Atualmente
 Buscando oportunidades como Analista de Sistemas / Desenvolvedor Full Stack e Cybersecurity. Trabalhando com IA aplicada a software: Claude Code, OpenAI Codex, orquestração de agentes e automação.
