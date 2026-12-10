@@ -1,7 +1,7 @@
 # Leonardo Moraes Lino
 **Arquiteto de Software | Engenheiro de Software | Full Stack Sênior | IA & Cybersecurity**
 > +10 anos construindo e sustentando sistemas em produção — multi-tenant, legislativos e municipais — com cerca de 60 aplicações no ar.
-📍 Campo Grande – MS, Brasil | 💼 Aberto a oportunidades como Analista de Sistemas / Desenvolvedor Full Stack e Cybersecurity
+📍 Campo Grande – MS, Brasil
 🔗 LinkedIn: linkedin.com/in/leonardo-moraes-lino-5a323a222 | ✉️ leonardocriacaoweb2021@gmail.com
 
 
@@ -27,4 +27,4 @@ OWASP Top 10, Cloudflare, ModSecurity, Fail2ban, WAF, Hardening Linux, análise 
 
 
 ### Atualmente
-Buscando oportunidades como Analista de Sistemas / Desenvolvedor Full Stack e Cybersecurity. Trabalhando com IA aplicada a software: Claude Code, OpenAI Codex, orquestração de agentes e automação.
+Trabalhando com IA aplicada a software: Claude Code, OpenAI Codex, orquestração de agentes e automação.
