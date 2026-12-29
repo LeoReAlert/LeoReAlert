@@ -128,6 +128,8 @@ Desenvolvedor desde 2009, com mais de 10 anos de experiência em arquitetura de 
 
 <div align="center">
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=LeoReAlert&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/LeoReAlert)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=LeoReAlert&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/LeoReAlert)
 [![GitHub Streak](https://streak-stats.demolab.com?user=LeoReAlert&theme=tokyonight&hide_border=true)](https://github.com/LeoReAlert)
 
 </div>
