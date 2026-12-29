@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-leonardo--moraes--lino-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-moraes-lino-5a323a222)
 [![GitHub](https://img.shields.io/badge/GitHub-LeoReAlert-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeoReAlert)
-![Campo Grande](https://img.shields.io/badge/Campo_Grande-MS-Brasil-009739?style=for-the-badge)
+![Campo Grande](https://img.shields.io/badge/Campo%20Grande-MS%2FBrasil-009739?style=for-the-badge)
 
 </div>
 
